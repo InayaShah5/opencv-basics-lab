@@ -5,6 +5,7 @@ OpenCV Basics Lab: Image Processing & Filters
 A hands-on Python project exploring image processing, color transformations, filters, and edge detection using OpenCV and NumPy.
 
 English
+
 About the Project
 
 This project is a beginner-friendly, hands-on introduction to image processing using Python, OpenCV (cv2), and NumPy.
