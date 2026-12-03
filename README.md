@@ -39,6 +39,23 @@ Upload your own image when prompted, or use the automatically generated sample i
 
 Project File: opencv-basics-lab.ipynb
 
+## 📸 Project Preview
+Here are some examples of the image-processing techniques implemented in this project.
+### 1. Image Processing Comparison
+![Image Processing Comparison](assets/opencv_comparison.png)
+
+### 2. Gaussian Blur
+![Gaussian Blur](assets/gaussian_blur.png)
+
+### 3. Sepia Filter
+![Sepia Filter](assets/sepia_filter.png)
+
+### 4. Canny Edge Detection
+![Canny Edge Detection](assets/canny_edges.png)
+
+### 5. Cartoon Effect
+![Cartoon Effect](assets/cartoon_effect.png)
+
 🇩🇪 Deutsch
 
 Über das Projekt
@@ -72,6 +89,24 @@ Die Zellen der Reihe nach ausführen.
 Ein eigenes Bild hochladen oder das automatisch erstellte Beispielbild verwenden.
 
 Projektdatei: opencv-basics-lab.ipynb
+
+## 📸 Projektvorschau
+Hier sind einige Beispiele der in diesem Projekt implementierten Bildverarbeitungstechniken.
+
+### 1. Bildverarbeitungsvergleich
+![Bildverarbeitungsvergleich](assets/opencv_comparison.png)
+
+### 2. Gaußscher Weichzeichner
+![Gaußscher Weichzeichner](assets/gaussian_blur.png)
+
+### 3. Sepia-Filter
+![Sepia-Filter](assets/sepia_filter.png)
+
+### 4. Kantenerkennung mit Canny
+![Kantenerkennung](assets/canny_edges.png)
+
+### 5. Cartoon-Effekt
+![Cartoon-Effekt](assets/cartoon_effect.png)
 
 Project Status
 
