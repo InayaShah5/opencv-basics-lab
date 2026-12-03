@@ -1,3 +1,6 @@
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/inayaShah5/opencv-basics-lab/blob/main/OpenCV_Basics%20%281%29.ipynb)
+
 OpenCV Basics Lab: Image Processing & Filters
 A hands-on Python project exploring image processing, color transformations, filters, and edge detection using OpenCV and NumPy.
 
